@@ -53,9 +53,9 @@ Open your browser at http://localhost:5500 to start playing or developing.
 ## Screenshots
 <table>
 <tr>
-  <td><img src="doc/screenshot1.png"/></td>
-  <td><img src="doc/screenshot2.png"/></td>
-  <td><img src="doc/screenshot3.png"/></td>
+  <td><img src="doc/screenshot1.png.png"/></td>
+  <td><img src="doc/screenshot2.png.png"/></td>
+  <td><img src="doc/screenshot3.png.png"/></td>
 </tr>
 </table>
 
